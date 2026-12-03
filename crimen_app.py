@@ -1,7 +1,7 @@
 # crimen_app.py
 # ============================================================
 #  DASHBOARD — Crimen en Los Ángeles: ¿dónde, cuándo y qué ocurre?
-#  Examen final 
+#  Examen final
 #  Felipe Farías · Benjamín Godoy — Visualización de la Información, UDD
 #  Ejecutar:  streamlit run crimen_app.py
 #
@@ -80,7 +80,7 @@ with st.sidebar:
 
     st.divider()
     st.caption(f"Dataset: {len(df):,} delitos (muestra 2016–2019)")
-    st.caption("Versión beta 2.1.0")
+  
 
 # ── 5. APLICAR LOS FILTROS (pandas puro) ─────────────────────
 mask = df["Año"].between(año_min, año_max) & df["Zona"].isin(zonas)
