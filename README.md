@@ -36,9 +36,7 @@ pip install -r requirements.txt
 streamlit run crimen_app.py
 ```
 
-## Versiones
-- `v2.1.0-beta` — Hito 1 (23 de noviembre)
-- `v3.0.0` — Examen final (3 de diciembre)
+
 
 ## Integrantes
 - Felipe Farías
