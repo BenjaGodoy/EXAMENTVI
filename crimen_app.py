@@ -1,7 +1,7 @@
 # crimen_app.py
 # ============================================================
 #  DASHBOARD — Crimen en Los Ángeles: ¿dónde, cuándo y qué ocurre?
-#  Examen final · Hito 1 · versión beta 2.1.0
+#  Examen final 
 #  Felipe Farías · Benjamín Godoy — Visualización de la Información, UDD
 #  Ejecutar:  streamlit run crimen_app.py
 #
