@@ -2,9 +2,9 @@
 
 Dashboard interactivo hecho con **Streamlit** y **Plotly Express** a partir del análisis exploratorio del Certamen 2 de Visualización de la Información (UDD, 2026).
 
-**App publicada:** [PEGAR AQUÍ EL ENLACE .streamlit.app](https://share.streamlit.io)
+**App publicada:** https://hito1examen-qg5s9rmhkghmafwaizbmro.streamlit.app
 
-![Captura del dashboard](captura.png)
+
 
 ## Descripción
 El dashboard responde **en qué zonas, en qué momentos y qué tipos de delito concentran la actividad criminal en Los Ángeles entre 2016 y 2019**. Está pensado para quienes planifican el patrullaje y la prevención.
