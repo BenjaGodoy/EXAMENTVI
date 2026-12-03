@@ -16,7 +16,6 @@ import streamlit as st
 # ── 1. CONFIGURACIÓN DE LA PÁGINA ────────────────────────────
 st.set_page_config(
     page_title="Crimen en Los Ángeles",
-    page_icon="🚓",
     layout="wide",
 )
 
@@ -61,7 +60,7 @@ df = cargar_datos()
 # Todo lo que está dentro de "with st.sidebar:" va al panel lateral.
 # Cada widget devuelve el valor elegido y lo guardamos en una variable.
 with st.sidebar:
-    st.title("🚓 Crimen en LA")
+    st.title("Crimen en LA")
     st.caption("Filtros globales — afectan todos los KPIs y gráficos")
 
     # slider de rango → tupla (año mínimo, año máximo)
@@ -117,7 +116,7 @@ k4.metric("Delitos con arresto", f"{pct_arresto:.1f}%",
 st.divider()
 
 # ── 8. PESTAÑAS: DÓNDE · CUÁNDO · QUÉ Y A QUIÉNES ────────────
-tab1, tab2, tab3 = st.tabs(["📍 Dónde", "🕒 Cuándo", "📊 Qué y a quiénes"])
+tab1, tab2, tab3 = st.tabs(["Dónde", "Cuándo", "Qué y a quiénes"])
 
 # ---------- 8.1 DÓNDE: MAPAS ----------
 with tab1:
